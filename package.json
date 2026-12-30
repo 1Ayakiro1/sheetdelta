@@ -1,0 +1,22 @@
+{
+  "name": "sheetdelta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПрайсЛинза — локальная сверка прайсов XLSX и CSV по артикулу",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm test && npm run build"
+  },
+  "dependencies": {
+    "xlsx-format": "2.5.0",
+    "@fontsource-variable/manrope": "6.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

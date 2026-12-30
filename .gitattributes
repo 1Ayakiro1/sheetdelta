@@ -1,0 +1,4 @@
+docs/index.html linguist-generated=true
+examples/*.csv -text
+examples/*.xlsx binary
+licenses/*.txt -text
